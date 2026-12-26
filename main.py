@@ -5,7 +5,7 @@ import platform
 from sarvamai import SarvamAI
 
 client = SarvamAI(
-    api_subscription_key="sk_7uoie53s_jOu98uIe7xV9oST97havSBOg"
+    api_subscription_key=your_api_key
 )
 
 # Give yourself time to switch to the target windowc
